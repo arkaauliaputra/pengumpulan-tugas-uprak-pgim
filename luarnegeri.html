@@ -1,0 +1,241 @@
+<html>
+
+
+    <style>
+
+        header {
+            width: 60px;
+        }
+
+        img {
+            width: 200px;
+        }
+        
+       
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .judul-kategori {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            border-left: 5px solid #007BFF;
+            padding-left: 10px;
+        }
+
+        .berita-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .berita-item {
+            display: flex;
+            gap: 20px;
+            background-color: #2335d4;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .berita-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .gambar-berita {
+            width: 300px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .isi-berita {
+            flex: 1;
+        }
+
+        .judul-berita {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0 0 10px;
+            color: #222;
+        }
+
+        .ringkasan-berita {
+            font-size: 14px;
+            color: #dfd6d6;
+            margin-bottom: 10px;
+        }
+
+        .link-baca {
+            font-size: 14px;
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        .link-baca:hover {
+            text-decoration: underline;
+
+            header {
+                background: linear-gradient(90deg, #1c4bce, #209ad3);
+                color: rgb(30, 57, 212);
+                padding: 2rem;
+                display: flex;
+                text-align: center;
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+                box-shadow: 0 3px 10px rgba(255, 255, 255, 0.2);
+                width: 50px;
+
+            }
+
+            .header img {
+                width: 30px;
+
+            }
+
+
+            header h1 {
+                color: black;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                width: 5opx;
+            }
+
+            nav {
+                display: flex;
+                justify-content: center;
+                gap: 2rem;
+                background-color: black;
+                padding: 1rem;
+            }
+
+            nav a {
+                color: #fff;
+                text-decoration: none;
+                font-weight: bold;
+                transition: 0, 8s;
+            }
+
+            nav a:hover {
+                color: #ffa500;
+                scale: 1.3;
+            }
+
+        }
+
+        .header {
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            width: 6px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            background-color: #0e11c7;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffa500;
+            scale: 1.3;
+        }
+
+        #footer {
+      background-color:blue;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    </style>
+    </head>
+    <header>
+        
+    </header>
+    
+    <body>
+        <div id="header">
+        <div style="display: flex; align-items: center;"><img
+            src="Poster_Sains_Rotasi_Siang__Malam__dan_Rotasi_Bumi_Gaya_Grafis_Polos-removebg-preview.png"
+            alt="Logo">
+            <h1 font-family: pixel;>BERITA INTERNASIONAL</h1>
+            </div>
+    </div>
+    
+        <nav>
+           <a href="ulangan.html">HOME</a>
+           <a href="olahraga.html">BERITA OLAHRAGA</a>
+           <a href="luarnegeri.html">BERITA INTERNASIONAL</a>
+           <a href="politik.html">BERITA POLITIK</a>
+            <div class="search-container">
+                <input type="text" placeholder="SEARCH..." class="search-input">
+                <button class="search-btn">🔍</button>
+        </nav>
+        <section class="kategori-politik">
+            <div class="container">
+                <h2 class="judul-kategori">BERITA INTERNASIONAL</h2>
+
+                <div class="berita-list">
+                    <article class="berita-item">
+                        <img src="berita scam.jpeg" alt="Gambar Berita" class="gambar-berita">
+                        <div class="isi-berita">
+                            <h3 class="judul-berita">SCAM INTERNASIONAL</h3>
+                            <p class="ringkasan-berita">Polisi Gabungan Asia Berhasil Tangkap Ribuan Pelaku Scam Internasional Lebih dari 1.800 orang ditangkap dalam operasi anti-penipuan (anti-scam) oleh otoritas dari tujuh negara Asia.
+Operasi ini dilakukan selama sebulan dari 28 April hingga 28 Mei oleh Singapura, Hong Kong, Korea Selatan, Malaysia, Maladewa, Thailand, dan Makau.</p>
+                            <a href="scam.html" class="link-baca"
+                                target="_blank">Baca Selengkapnya</a>
+                        </div>
+                    </article>
+
+                    <article class="berita-item">
+                        <img src="putin.jpeg" alt="Gambar Berita"
+                            class="gambar-berita">
+                        <div class="isi-berita">
+                            <h3 class="judul-berita">PUTIN BALAS SERANGAN UKRAINA</h3>
+                            <p class="ringkasan-berita">Putin Akan Balas Serangan Mengejutkan Ukraina ke Pesawat Pengebom Rusia Presiden Amerika Serikat Donald Trump mengatakan bahwa Presiden Rusia Vladimir Putin telah mengingatkan bahwa ia akan membalas dendam atas serangan drone Ukraina yang mengejutkan terhadap armada pesawat pengebom Moskow. Trump pun menyebut bahwa Putin tidak siap untuk "perdamaian segera."</p>
+                            <a href="olahraga2.html"
+                                class="link-baca" target="_blank">Baca Selengkapnya</a>
+                        </div>
+                    </article>
+
+                    <article class="berita-item">
+                        <img src="israelgaza.jpeg" alt="Gambar Berita"
+                            class="gambar-berita">
+                        <div class="isi-berita">
+                            <h3 class="judul-berita">BERITA GAZA</h3>
+                            <p class="ringkasan-berita">Pilu 10 Orang Tewas dalam Serangan Terbaru Israel di Gaza Israel terus melancarkan serangan di Jalur Gaza. Badan pertahanan sipil Gaza mengatakan serangan terbaru Israel menewaskan sedikitnya 10 orang di wilayah Palestina tersebut pada hari Kamis (5/6), saat militer terus meningkatkan serangan.
+"Sepuluh martir sejauh ini akibat serangan Israel sejak fajar," kata juru bicara badan tersebut Mahmud Bassal kepada AFP, Kamis (5/6/2025).
+
+Dia menambahkan bahwa pasukan Israel telah menargetkan daerah-daerah tempat warga sipil yang mengungsi berlindung di kota Khan Younis dan rumah-rumah di Kota Gaza dan kota Deir el-Balah.</p>
+                            <a href="israel.html"
+                                class="link-baca" target="_blank">Baca Selengkapnya</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <div id="footer">
+    <p>&copy; KaaNews | Created by Arka</p>
+  </div>
+    </body>
+
+</html>

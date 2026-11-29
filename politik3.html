@@ -1,0 +1,181 @@
+<html>
+
+
+    <style>
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .judul-kategori {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            border-left: 5px solid #007BFF;
+            padding-left: 10px;
+        }
+
+        .berita-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .berita-item {
+            display: flex;
+            gap: 20px;
+            background-color: #2335d4;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .berita-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .gambar-berita {
+            width: 300px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .isi-berita {
+            flex: 1;
+        }
+
+        .judul-berita {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0 0 10px;
+            color: #222;
+        }
+
+        .ringkasan-berita {
+            font-size: 14px;
+            color: #dfd6d6;
+            margin-bottom: 10px;
+        }
+
+        .link-baca {
+            font-size: 14px;
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        .link-baca:hover {
+            text-decoration: underline;
+
+            header {
+                background: linear-gradient(90deg, #1c4bce, #209ad3);
+                color: rgb(30, 57, 212);
+                padding: 2rem;
+                display: flex;
+                text-align: center;
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+                box-shadow: 0 3px 10px rgba(255, 255, 255, 0.2);
+
+            }
+
+            header img {
+                width: 200px;
+            }
+
+            header h1 {
+                color: #0a1cc4;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            }
+
+            nav {
+                display: flex;
+                justify-content: center;
+                gap: 2rem;
+                background-color: #0e11c7;
+                padding: 1rem;
+            }
+
+            nav a {
+                color: #fff;
+                text-decoration: none;
+                font-weight: bold;
+                transition: 0, 8s;
+            }
+
+            nav a:hover {
+                color: #ffa500;
+                scale: 1.3;
+            }
+
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            background-color: #0e11c7;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffa500;
+            scale: 1.3;
+        }
+
+        .h3 {
+            margin-left: -300px;
+            color: white;
+        }
+    </style>
+    </head>
+
+    <body>
+        <h1 font-family: pixel;>BERITA IJAZAH JOKOWI</h1>
+        <nav>
+           <a href="ulangan.html">HOME</a>
+           <a href="olahraga.html">BERITA OLAHRAGA</a>
+           <a href="luarnegeri.html">BERITA INTERNASIONAL</a>
+           <a href="politik.html">BERITA POLITIK</a>
+            <div class="search-container">
+                <input type="text" placeholder="SEARCH..." class="search-input">
+                <button class="search-btn">🔍</button>
+        </nav>
+        <section class="kategori-politik">
+            <div class="container">
+                <h2 class="judul-kategori">ISU IJAZAH JOKOWI</h2>
+
+                <div class="berita-list">
+                    <article class="berita-item">
+                        <img src="ijazah jokowi.jpg" alt="Gambar Berita" class="gambar-berita">
+                        <div class="isi-berita">
+                            <h3 class="judul-berita">PERMASALAHAN IJAZAH JOKOWI</h3>
+                            <p class="ringkasan-berita">Gugatan intervensi diajukan teman Joko Widodo di SMAN 6 dalam sidang gugatan ijazah Jokowi di PN Solo. TIPU UGM melakukan hal yang sama di PN Sleman. Teman satu angkatan mantan presiden Joko Widodo di Sekolah Menengah Atas (SMA) Negeri 6 Solo mengajukan gugatan intervensi dalam sidang kasus ijazah Jokowi di Pengadilan Negeri Solo, Senin, 2 Juni 2025. Gugatan intervensi juga dilakukan tim Tolak Ijazah Palsu Usaha Gakpunya Malu (TIPU UGM) di Pengadilan Negeri Sleman, DIY, pada 22 Mei 2025, saat menyidangkan gugatan pengacara asal Makassar Komardin terhadap Pimpinan UGM dan dosen pembimbing Jokowi terkait kegaduhan akibat isu ijazah palsu Jokowi. Tim TIPU UGM juga yang mengajukan gugatan di PN Solo terhadap Jokowi, UGM dan SMAN 6 atas dugaan ijazah palsu mantan Wali Kota Solo itu.</p>
+                               <div class="h3"><h3><p></p></h3>
+                                Lalu apa gugatan intervensi itu? Dikutip dari laman Hukumonline, gugatan intervensi (intervention lawsuit) adalah mekanisme hukum ketika pihak ketiga yang merasa memiliki kepentingan terkait dengan perkara perdata yang sedang berlangsung dapat ikut serta dalam persidangan.
+Intervensi ini dapat terjadi karena pihak ketiga tersebut merasa haknya terganggu atau ingin melindungi kepentingannya dalam perkara tersebut. Gugatan intervensi dapat diajukan baik oleh pihak ketiga secara sukarela (tussenkomst) maupun atas permintaan salah satu pihak dalam perkara tersebut (voeging atau vrijwaring).Dalam kasus di PN Solo, gugatan intervensi diajukan Alumni SMA Negeri 6 Solo Angkatan 1980 yang merasa terganggu atas gugatan terhadap almamater mereka.
+"Bahwa sebagai alumni-alumni SMA Negeri 6 Surakarta (Solo) memiliki rasa cinta, rasa tanggung jawab terhadap nama baik SMA Negeri 6 Surakarta (Solo) dan sekaligus memiliki produk hukum SMA Negeri 6 Surakarta, berupa ijazah yang menjadi obyek gugatan pemohon untuk intervensi," ujar Kuasa Hukum Alumni SMA 6 Solo Angkatan 1980, Wahyu Teo.Lebih lanjut Wahyu menyatakan teman angkatan Jokowi memiliki kepentingan hukum dan merasa dirugikan dengan adanya gugatan dari Muhammad Taufiq yang mengatasnamakan diri TIPU UGM. Dia menyebut pemohon intervensi secara sukarela bergabung dalam tergugat.
+"Berdasarkan alasan-alasan tersebut pemohon memohon Ketua Majelis berkenan mengabulkan permohonan," ungkap dia.
+Setelah pembacaan gugatan intervensi, Majelis Hakim akan mengambil keputusan sela berkaitan diterima atau ditolaknya gugatan intervensi tersebut.Namun sebelum itu, Majelis Hakim meminta baik kepada pihak penggugat dan tergugat untuk membuat tanggapan tentang permohonan intervensi. Sidang putusan gugatan intervensi dijadwalkan pada Kamis, 5 Juni 2025.</P>
+                        </div>
+                    </article>
